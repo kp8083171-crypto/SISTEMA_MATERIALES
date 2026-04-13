@@ -1,0 +1,14 @@
+C:\Users\KEVIN\OneDrive\Desktop\SISTEMA_MATERIALES\sistema_materiales\bin\Debug\net10.0\sistema_materiales.exe
+C:\Users\KEVIN\OneDrive\Desktop\SISTEMA_MATERIALES\sistema_materiales\bin\Debug\net10.0\sistema_materiales.deps.json
+C:\Users\KEVIN\OneDrive\Desktop\SISTEMA_MATERIALES\sistema_materiales\bin\Debug\net10.0\sistema_materiales.runtimeconfig.json
+C:\Users\KEVIN\OneDrive\Desktop\SISTEMA_MATERIALES\sistema_materiales\bin\Debug\net10.0\sistema_materiales.dll
+C:\Users\KEVIN\OneDrive\Desktop\SISTEMA_MATERIALES\sistema_materiales\bin\Debug\net10.0\sistema_materiales.pdb
+C:\Users\KEVIN\OneDrive\Desktop\SISTEMA_MATERIALES\sistema_materiales\obj\Debug\net10.0\sistema_materiales.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KEVIN\OneDrive\Desktop\SISTEMA_MATERIALES\sistema_materiales\obj\Debug\net10.0\sistema_materiales.AssemblyInfoInputs.cache
+C:\Users\KEVIN\OneDrive\Desktop\SISTEMA_MATERIALES\sistema_materiales\obj\Debug\net10.0\sistema_materiales.AssemblyInfo.cs
+C:\Users\KEVIN\OneDrive\Desktop\SISTEMA_MATERIALES\sistema_materiales\obj\Debug\net10.0\sistema_materiales.csproj.CoreCompileInputs.cache
+C:\Users\KEVIN\OneDrive\Desktop\SISTEMA_MATERIALES\sistema_materiales\obj\Debug\net10.0\sistema_materiales.dll
+C:\Users\KEVIN\OneDrive\Desktop\SISTEMA_MATERIALES\sistema_materiales\obj\Debug\net10.0\refint\sistema_materiales.dll
+C:\Users\KEVIN\OneDrive\Desktop\SISTEMA_MATERIALES\sistema_materiales\obj\Debug\net10.0\sistema_materiales.pdb
+C:\Users\KEVIN\OneDrive\Desktop\SISTEMA_MATERIALES\sistema_materiales\obj\Debug\net10.0\sistema_materiales.genruntimeconfig.cache
+C:\Users\KEVIN\OneDrive\Desktop\SISTEMA_MATERIALES\sistema_materiales\obj\Debug\net10.0\ref\sistema_materiales.dll
