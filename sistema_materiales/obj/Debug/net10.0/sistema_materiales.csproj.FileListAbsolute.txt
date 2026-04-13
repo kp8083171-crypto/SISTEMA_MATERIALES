@@ -12,3 +12,4 @@ C:\Users\KEVIN\OneDrive\Desktop\SISTEMA_MATERIALES\sistema_materiales\obj\Debug\
 C:\Users\KEVIN\OneDrive\Desktop\SISTEMA_MATERIALES\sistema_materiales\obj\Debug\net10.0\sistema_materiales.pdb
 C:\Users\KEVIN\OneDrive\Desktop\SISTEMA_MATERIALES\sistema_materiales\obj\Debug\net10.0\sistema_materiales.genruntimeconfig.cache
 C:\Users\KEVIN\OneDrive\Desktop\SISTEMA_MATERIALES\sistema_materiales\obj\Debug\net10.0\ref\sistema_materiales.dll
+C:\Users\KEVIN\OneDrive\Desktop\SISTEMA_MATERIALES\sistema_materiales\obj\Debug\net10.0\sistema_materiales.sourcelink.json
